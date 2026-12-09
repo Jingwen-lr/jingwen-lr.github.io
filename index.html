@@ -150,6 +150,14 @@ p { margin: 0; text-wrap: pretty; }
 .uses li:last-child { border-bottom: 1px solid rgb(40 39 36 / 0.2); }
 .vig.stat { justify-content: space-between; }
 .vig.stat .big { font-family: var(--serif); font-weight: 300; font-size: 3.6rem; line-height: 0.95; letter-spacing: -0.03em; margin-top: auto; }
+.ebook-top { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 3rem clamp(2rem, 6vw, 6rem); align-items: center; padding: 0 var(--gutter); }
+.ebook-top .head { padding: 0; }
+.ebook-top .actions { margin-top: 2rem; }
+.ebook .shot { box-shadow: 0 2rem 3.5rem -2rem rgb(40 39 36 / 0.4); border: 1px solid rgb(40 39 36 / 0.1); }
+.marquee .row.shotrow { grid-auto-columns: 24rem; }
+.shotrow .shot { min-height: 0; display: block; }
+.shotrow .shot img { aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; }
+@media (max-width: 860px) { .ebook-top { grid-template-columns: 1fr; } .marquee .row.shotrow { grid-auto-columns: 18rem; } }
 /* ---------- code ---------- */
 .code { background: var(--card); padding: clamp(4rem, 9vw, 7rem) var(--gutter); }
 .code .intro { margin-top: 1.25rem; max-width: 38rem; font-size: 1.2rem; color: var(--ink-2); }
@@ -292,37 +300,47 @@ p { margin: 0; text-wrap: pretty; }
   </section>
 
   <section class="ebook" id="ebook">
-    <div class="head">
-      <h2 data-lines>A textbook with a tutor inside.</h2>
-      <p>I lead engineering on an AI eTextbook used in university courses. Students read, ask, speak and practice in one place.</p>
-      <p class="note">It sits behind a course login, so I demo it live. <a href="#contact">Ask me for a walkthrough.</a></p>
+    <div class="ebook-top">
+      <div class="head">
+        <h2 data-lines>A textbook with a tutor inside.</h2>
+        <p>I lead engineering on the AristAI eBook, used by 5,000+ students, including FSHN 101 and FSHN 120 at the University of Illinois. Students read, ask, speak and practice in one place.</p>
+        <div class="actions"><a class="btn" href="https://ebook.aristai.io/landing">Tour the eBook <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h12M11 5l5 5-5 5"/></svg></a></div>
+      </div>
+      <figure class="shot" data-fade data-drift>
+        <div class="chrome" aria-hidden="true"><i></i><i></i><i></i><span>ebook.aristai.io</span></div>
+        <a href="https://ebook.aristai.io/landing"><img src="ebook/hero-class.webp" alt="AI Classroom in FSHN 101: an AI version of the professor and four student characters discuss the chapter with the student" width="1400" height="1044"></a>
+        <figcaption>AI Classroom: an AI professor and four student characters talk the chapter through</figcaption>
+      </figure>
     </div>
     <div class="uses">
       <div>
         <h3>What students do with it</h3>
         <ul>
           <li>Ask the book questions in their own words. It has answered 10,000+ of them, and it searches the whole book before saying a topic isn't covered.</li>
-          <li>Talk to a voice tutor out loud, in English, Spanish or Chinese.</li>
-          <li>Practice in 26 interactive 3D labs: cooking, drawing blood, clinical nutrition cases.</li>
-          <li>See what they've understood and what is due for review.</li>
+          <li>Talk a chapter through with an AI version of the professor and four student characters, or out loud with a voice tutor in English, Spanish or Chinese.</li>
+          <li>Practice in interactive 3D labs: 14 kitchens in FSHN 101, plus drawing blood and clinical nutrition cases.</li>
+          <li>Study with flashcards and tests built from each chapter.</li>
         </ul>
       </div>
       <div>
         <h3>What teachers do with it</h3>
         <ul>
-          <li>Generate a narrated video for any chapter, then regenerate, batch or cancel. 62+ made so far.</li>
-          <li>Review where the AI placed each concept, and approve, edit or reject it.</li>
-          <li>Look at real samples before switching on any AI behavior for their class.</li>
+          <li>Start from what they already teach: upload files or import from Canvas, then generate slides, a video and a podcast for each chapter.</li>
+          <li>See what the class is asking before the next lecture, grouped by topic.</li>
+          <li>Review what the AI does and approve it before it goes live for their class.</li>
           <li>Get trained by me. I deploy at the university and turn their feedback into fixes.</li>
         </ul>
       </div>
     </div>
-    <div class="marquee" aria-label="AI eTextbook in numbers"><div class="row">
-      <div class="vig lead"><div><h3>AI eTextbook</h3><span class="status"><i></i>Live in courses</span></div><div><div class="big">5,000+</div><p>students</p></div></div>
-      <div class="vig stat"><h3>Questions answered</h3><div class="big">10,000+</div><p class="cap">asked by students, logged and used to fix the product</p></div>
-      <div class="vig"><h3>Voice tutor</h3><p class="cap">Real-time, in three languages</p><div class="wave" aria-hidden="true"><i style="height:18%"></i><i style="height:60%"></i><i style="height:75%"></i><i style="height:82%"></i><i style="height:57%"></i><i style="height:40%"></i><i style="height:24%"></i><i style="height:32%"></i><i style="height:29%"></i><i style="height:50%"></i><i style="height:47%"></i><i style="height:40%"></i><i style="height:41%"></i><i style="height:66%"></i><i style="height:92%"></i><i style="height:83%"></i><i style="height:65%"></i><i style="height:24%"></i><i style="height:52%"></i><i style="height:60%"></i><i style="height:62%"></i><i style="height:39%"></i><i style="height:31%"></i><i style="height:23%"></i><i style="height:43%"></i><i style="height:57%"></i><i style="height:64%"></i><i style="height:68%"></i><i style="height:38%"></i><i style="height:42%"></i><i style="height:69%"></i><i style="height:93%"></i><i style="height:81%"></i><i style="height:63%"></i><i style="height:28%"></i><i style="height:42%"></i><i style="height:39%"></i><i style="height:35%"></i><i style="height:31%"></i><i style="height:29%"></i><i style="height:25%"></i><i style="height:44%"></i><i style="height:77%"></i><i style="height:84%"></i><i style="height:82%"></i><i style="height:47%"></i></div><div class="langs"><span>English</span><span>Español</span><span>中文</span></div></div>
-      <div class="vig stat"><h3>3D practice labs</h3><div class="big">26</div><p class="cap">built in three weeks</p></div>
-      <div class="vig stat"><h3>Chapter videos</h3><div class="big">62+</div><p class="cap">generated by a pipeline on AWS</p></div>
+    <div class="marquee" aria-label="Screens from the AristAI eBook"><div class="row shotrow">
+      <figure class="shot"><img src="ebook/reader.webp" alt="A chapter of FSHN 101 with its learning objectives and quizzes" loading="lazy"><figcaption>The chapter, its objectives and quizzes on one page</figcaption></figure>
+      <figure class="shot"><img src="ebook/study-cards.webp" alt="A flashcard from the chapter 3 study set" loading="lazy"><figcaption>Study sets built from each chapter: 721 flashcards in FSHN 101</figcaption></figure>
+      <figure class="shot"><img src="ebook/lab-bread.webp" alt="A 3D kitchen lab where the student bakes sourdough bread" loading="lazy"><figcaption>3D kitchen lab: sourdough, one of 14 in FSHN 101</figcaption></figure>
+      <figure class="shot"><img src="ebook/lab-salmon.webp" alt="A 3D kitchen lab where the student broils salmon" loading="lazy"><figcaption>3D kitchen lab: broiled salmon</figcaption></figure>
+      <figure class="shot"><img src="ebook/nutrition.webp" alt="The nutrition tracker used in the FSHN 120 Step Project" loading="lazy"><figcaption>Nutrition tracker inside the book, for FSHN 120</figcaption></figure>
+      <figure class="shot"><img src="ebook/workspace.webp" alt="The instructor workspace with buttons to generate slides, video and podcast per chapter" loading="lazy"><figcaption>For teachers: generate slides, video and podcast per chapter</figcaption></figure>
+      <figure class="shot"><img src="ebook/students.webp" alt="The Student Management dashboard showing questions over time and the most-asked topics" loading="lazy"><figcaption>For teachers: what the class is asking, grouped by topic</figcaption></figure>
+      <figure class="shot"><img src="ebook/study-test.webp" alt="Setting up a practice test: number of questions and question types" loading="lazy"><figcaption>Practice tests students set up themselves</figcaption></figure>
     </div></div>
   </section>
 
